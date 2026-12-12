@@ -9,8 +9,8 @@ dns:
   ipv6: false
   enhanced-mode: redir-host
   nameserver:
-    - https://8.8.8.8/dns-query#自动切换
-    - https://1.1.1.1/dns-query#自动切换
+    - 8.8.8.8
+    - 8.8.4.4
   proxy-server-nameserver:
     - 223.5.5.5
     - 8.8.8.8
